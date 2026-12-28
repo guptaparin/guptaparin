@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="232" viewBox="0 0 360 232" role="img" aria-labelledby="t d">
+  <title id="t">Parin Gupta</title>
+  <desc id="d">B.E. Computer Engineering, 9.72 CGPA, TIET. AI/ML Systems, Edge Inference and Security. Google Student Ambassador (Gemini).</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs>
+  <rect x="1" y="1" width="358" height="230" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="180" y="50" font-size="34" font-weight="700" fill="#f8fafc">Parin Gupta</text>
+    <rect x="125" y="65" width="110" height="4" rx="2" fill="url(#g)"/>
+    <text x="180" y="100" font-size="19" font-weight="600" fill="#22d3ee">AI/ML Systems,</text>
+    <text x="180" y="124" font-size="19" font-weight="600" fill="#22d3ee">Edge Inference &amp; Security</text>
+    <text x="180" y="159" font-size="15" fill="#94a3b8">B.E. Computer Engineering</text>
+    <text x="180" y="181" font-size="15" fill="#94a3b8">9.72 CGPA · TIET</text>
+    <text x="180" y="212" font-size="15" fill="#94a3b8">Google Student Ambassador (Gemini)</text>
+  </g>
+</svg>

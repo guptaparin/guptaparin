@@ -1,5 +1,7 @@
 <p align="center">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/header-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <img src="assets/header-light.svg" width="900" alt="Parin Gupta: B.E. Computer Engineering (9.72 CGPA, TIET), AI/ML Systems, Edge Inference and Security, Google Student Ambassador (Gemini)">
   </picture>
