@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="190" viewBox="0 0 900 190" role="img" aria-labelledby="t d">
+  <title id="t">Parin Gupta</title>
+  <desc id="d">B.E. Computer Engineering, 9.72 CGPA, TIET. AI/ML Systems, Edge Inference and Security. Google Student Ambassador (Gemini).</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs>
+  <rect x="1" y="1" width="898" height="188" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="450" y="68" font-size="42" font-weight="700" fill="#0f172a">Parin Gupta</text>
+    <rect x="390" y="84" width="120" height="4" rx="2" fill="url(#g)"/>
+    <text x="450" y="119" font-size="20" font-weight="600" fill="#0e7490">AI/ML Systems, Edge Inference &amp; Security</text>
+    <text x="450" y="150" font-size="16" fill="#475569">B.E. Computer Engineering (9.72 CGPA, TIET)</text>
+    <text x="450" y="173" font-size="16" fill="#475569">Google Student Ambassador (Gemini)</text>
+  </g>
+</svg>
